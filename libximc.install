@@ -1,0 +1,11 @@
+set -e
+cd `dirname $0`
+changelog=libximc/debian/changelog
+[ -f $changelog ]
+version=` sed -n '1s/^libximc7 (\([^)]*\)).*/\1/p' $changelog `
+for p in libximc7 libximc7-dev libximc7-dbgsym
+do
+	pkg=${p}_${version}_armhf.deb 
+	[ -f $pkg ]
+	dpkg -i $pkg
+done
