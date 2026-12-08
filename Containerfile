@@ -14,13 +14,10 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
     ca-certificates \
     \
     lsb-release \
+    pkgconf \
     cmake \
     autotools-dev doxygen bison flex libltdl-dev libfl-dev \
     \
- && rm -rf /var/lib/apt/lists/*
-
-RUN apt-get update && apt-get install -y --no-install-recommends \
-    pkgconf \
  && rm -rf /var/lib/apt/lists/*
 
 WORKDIR /work
