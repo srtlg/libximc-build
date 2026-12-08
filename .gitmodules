@@ -1,0 +1,4 @@
+[submodule "libximc"]
+	path = libximc
+	url = https://github.com/srtlg/libximc.git
+	branch = development-trixie-armhf
